@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-neon-cyan: #22d3ee;
+  --color-neon-pink: #ec4899;
+  --color-neon-purple: #9333ea;
+  --color-neon-lime: #4ade80;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-white font-sans antialiased selection:bg-cyan-500/30 overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .neon-border-cyan {
+    box-shadow: 0 0 5px rgba(34, 211, 238, 0.5), 0 0 10px rgba(34, 211, 238, 0.5);
+  }
+  .neon-border-pink {
+    box-shadow: 0 0 5px rgba(236, 72, 153, 0.5), 0 0 10px rgba(236, 72, 153, 0.5);
+  }
+  .neon-text-cyan {
+    text-shadow: 0 0 5px rgba(34, 211, 238, 0.5);
+  }
+  .neon-text-pink {
+    text-shadow: 0 0 5px rgba(236, 72, 153, 0.5);
+  }
+  
+  .glass {
+    @apply bg-white/5 border border-white/10 backdrop-blur-md rounded-3xl;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
